@@ -303,7 +303,8 @@ impl Client {
 
     #[cfg(test)]
     pub fn new_for_testing(client_id: &str, secret: &str, api: &str) -> Self {
-        let key = jsonwebtoken::EncodingKey::from_secret(secret.as_bytes());
+        let key = jsonwebtoken::EncodingKey::from_secret(secret.as_bytes())
+            .expect("Should create key from secret");
 
         Client {
             client_id: client_id.to_string(),
