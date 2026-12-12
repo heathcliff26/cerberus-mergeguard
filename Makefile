@@ -6,7 +6,7 @@ TAG ?= latest
 
 # Build the binary in release mode
 release:
-	hack/build-release.sh
+	hack/containerized hack/release.sh
 
 # Build the container image
 image:

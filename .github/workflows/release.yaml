@@ -76,7 +76,7 @@ jobs:
       update: ${{ inputs.update }}
       tag: ${{ needs.extract-version.outputs.version }}
       release-artifacts: "release/*"
-      artifacts: "cerberus-mergeguard-*"
+      artifacts: "cerberus-mergeguard"
       prerelease: ${{ inputs.prerelease }}
     secrets: inherit
 
