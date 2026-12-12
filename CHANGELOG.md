@@ -1,11 +1,27 @@
 # Changelog
 
+Version v0.5.9
+--------------------
+Released: 2026-12-12
+
+🐛 Bug Fixes:
+- Adapt to new rust behaviour for coverage
+- *(container)* Update image docker.io/library/alpine to v3.25.0
+- *(container)* Update image docker.io/library/rust to v1.100.1
+- *(deps)* Update rust crate jsonwebtoken to 12.0.0
+- *(coverprofiles)* Fix returning empty coverage
+
+⚙️ Miscellaneous Tasks:
+- Synced file(s) with heathcliff26/ci
+- *(ci)* Build artifacts with goreleaser
+
 Version v0.5.8
 --------------------
 Released: 2026-11-12
 
 ⚙️ Miscellaneous Tasks:
 - *(container)* Update image docker.io/library/alpine to v3.24.4
+- *(release)* Bump crate version to v0.5.8
 
 Version v0.5.7
 --------------------
