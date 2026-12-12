@@ -107,20 +107,12 @@ jobs:
       - lint
       - test
       - validate
-      - e2e
     permissions:
       contents: read
-    strategy:
-      fail-fast: false
-      matrix:
-        include:
-          - arch: amd64
-          - arch: arm64
     with:
       cmd: "make release"
-      artifact: "dist/cerberus-mergeguard-${{ matrix.arch }}"
-      artifact-name: "cerberus-mergeguard-${{ matrix.arch }}"
-      architecture: "${{ matrix.arch }}"
+      artifact: "dist/*"
+      artifact-name: "cerberus-mergeguard"
       cache: true
 
   build-image:
